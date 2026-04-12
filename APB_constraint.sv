@@ -5,7 +5,7 @@ property read_after_writes;
 endproperty
 
 //checks if all items are at zero after reset
-property all_zero;
+property reset_check_Penable;
   @(posedge HCLK) 
     $rose(HRESETn) |-> Penable == 0;
 endproperty
